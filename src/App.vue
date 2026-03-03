@@ -5,7 +5,7 @@
 
       <!-- Header -->
       <h1 class="text-3xl font-bold text-white mb-6 tracking-wide">
-        Carine store
+        Carine store.
       </h1>
 
       <!-- Filters -->
